@@ -40,9 +40,10 @@ const EMPTY = '.';
 // need only ~26k solves between them; the other 5 burn any allowance
 // without solving (uniform-random 60-70, needle-in-haystack). 2,000,000
 // solves took 65.8 s wall here -- past the 60 s limit, which scores 0 on
-// every instance. 1,000,000 solves keeps all 5 solves at ~33 s wall,
-// leaving headroom for a slower grader CPU.
-const TOTAL_WORK_LIMIT = 1000000;
+// every instance. 650,000 solves keeps all 5 solves at 19.7 s wall,
+// about a third of the budget as the kit advises, leaving headroom for a
+// harder final set and a slower grader sandbox.
+const TOTAL_WORK_LIMIT = 650000;
 // A single puzzle may borrow at most this multiple of its fair share of the
 // remaining budget, so one hard puzzle cannot starve the other nine.
 const BORROW_MULTIPLE = 2.5;
